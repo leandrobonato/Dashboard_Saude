@@ -1,0 +1,75 @@
+body {
+    background-color: #f4f6f8;
+    font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+.cabecalho-app {
+    background: linear-gradient(90deg, #0d47a1 0%, #1565c0 60%, #1976d2 100%);
+    color: #ffffff;
+    padding: 18px 28px;
+    margin-bottom: 18px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.cabecalho-app h1 {
+    margin: 0;
+    font-size: 1.6rem;
+    font-weight: 600;
+}
+
+.cabecalho-app p {
+    margin: 2px 0 0 0;
+    opacity: 0.9;
+    font-size: 0.9rem;
+}
+
+.cartao-kpi {
+    background: #ffffff;
+    border-radius: 10px;
+    padding: 16px 18px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+    border-left: 5px solid #1976d2;
+    height: 100%;
+}
+
+.cartao-kpi.alerta-normal { border-left-color: #2E7D32; }
+.cartao-kpi.alerta-atencao { border-left-color: #F9A825; }
+.cartao-kpi.alerta-critico { border-left-color: #C62828; }
+
+.cartao-kpi .valor-kpi {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #1a1a1a;
+}
+
+.cartao-kpi .rotulo-kpi {
+    font-size: 0.82rem;
+    color: #666;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+}
+
+.badge-alerta {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 12px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: #fff;
+}
+
+.badge-Normal { background-color: #2E7D32; }
+.badge-Atenção { background-color: #F9A825; color: #222; }
+.badge-Crítico { background-color: #C62828; }
+
+.rodape-app {
+    text-align: center;
+    color: #888;
+    font-size: 0.78rem;
+    padding: 18px 0 24px 0;
+}
+
+.nav-tabs .nav-link.active {
+    font-weight: 600;
+    color: #0d47a1 !important;
+}

@@ -1,0 +1,11 @@
+hospital_id,nome,regiao,uf,cidade,lat,lon,leitos_uti,leitos_enfermaria
+H01,Hospital Regional Norte I,Norte,AM,Manaus,-3.119,-60.0217,20,80
+H02,Hospital Regional Norte II,Norte,PA,Belém,-1.4558,-48.4902,15,60
+H03,Hospital Regional Nordeste I,Nordeste,BA,Salvador,-12.9777,-38.5016,30,120
+H04,Hospital Regional Nordeste II,Nordeste,PE,Recife,-8.0476,-34.877,25,100
+H05,Hospital Regional Centro-Oeste I,Centro-Oeste,GO,Goiânia,-16.6869,-49.2648,18,70
+H06,Hospital Regional Centro-Oeste II,Centro-Oeste,DF,Brasília,-15.7939,-47.8828,22,90
+H07,Hospital Regional Sudeste I,Sudeste,SP,São Paulo,-23.5505,-46.6333,40,160
+H08,Hospital Regional Sudeste II,Sudeste,RJ,Rio de Janeiro,-22.9068,-43.1729,35,140
+H09,Hospital Regional Sul I,Sul,SC,Florianópolis,-27.5954,-48.548,16,65
+H10,Hospital Regional Sul II,Sul,RS,Porto Alegre,-30.0346,-51.2177,24,95
